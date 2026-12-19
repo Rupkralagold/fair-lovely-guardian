@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "327477065114",
+    "project_id": "fair-lovely-guardian",
+    "storage_bucket": "fair-lovely-guardian.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327477065114:android:2e548fce924e0befdc3623",
+        "android_client_info": {
+          "package_name": "com.fairlovely.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0SOA2NkqoT5JSeAOZlDg0vTHID2lvke8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
