@@ -1,0 +1,11 @@
+{
+  "version": "1.1.62",
+  "versionCode": 73,
+  "apkUrl": "https://raw.githubusercontent.com/Rupkralagold/fair-lovely-guardian/main/app-release.apk",
+  "changeNotes": "Fair & Lovely 1.1.62 — প্রথম রিলিজ",
+  "forceUpdate": false,
+  "sha256": "এখানে_APK_এর_SHA256_বসবে",
+  "history": [
+    { "version": "1.1.62", "changeNotes": "প্রথম রিলিজ" }
+  ]
+}
